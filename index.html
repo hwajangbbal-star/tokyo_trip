@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>도쿄 4박 5일 · 2027.1.13–17</title>
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:#f3f5f6; --card:#fff; --ink:#172026; --sub:#56646d; --rule:#d9e0e4;
+  --main:#0b5563; --main-ink:#fff; --soft:#e2eff1; --warn:#a33a12; --warn-bg:#fdeee6;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#11181c; --card:#1a2429; --ink:#e9eef0; --sub:#a3b1b8; --rule:#2f3d44;
+  --main:#7cc7d4; --main-ink:#0c2329; --soft:#20363c; --warn:#ffb08d; --warn-bg:#3a241b;
+}}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:112.5%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 "Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px}
+header{padding:36px 0 20px}
+h1{font-size:2rem;line-height:1.2;margin:0 0 8px;letter-spacing:-.02em}
+h2{font-size:1.4rem;line-height:1.3;margin:0 0 4px;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:0;line-height:1.4}
+p{margin:0}
+a{color:var(--main);text-underline-offset:3px}
+a:focus-visible,input:focus-visible{outline:3px solid var(--main);outline-offset:2px;border-radius:4px}
+.sub{color:var(--sub)}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;padding-top:8px;padding-bottom:8px}
+nav a{flex:1 0 auto;text-align:center;padding:9px 11px;border-radius:8px;text-decoration:none;color:var(--ink);font-size:.92rem;font-weight:600;white-space:nowrap}
+nav a.on{background:var(--main);color:var(--main-ink)}
+section{padding:32px 0 8px;scroll-margin-top:56px}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px;margin-top:14px}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 16px}
+dt{color:var(--sub)} dd{margin:0;font-weight:600}
+dd small{display:block;font-weight:400;color:var(--sub);font-size:.88rem}
+.todo{list-style:none;margin:0;padding:0}
+.todo li+li{border-top:1px solid var(--rule)}
+.todo label{display:grid;grid-template-columns:24px 1fr;gap:12px;padding:12px 0;cursor:pointer}
+.todo input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--main)}
+.todo input:checked+span{color:var(--sub);text-decoration:line-through}
+.todo small{display:block;color:var(--sub);font-size:.9rem}
+.when{font-weight:700;color:var(--warn)}
+ol.line{list-style:none;margin:18px 0 0;padding:0}
+ol.line>li{display:grid;grid-template-columns:58px 1fr;gap:0 26px;position:relative;padding-bottom:22px}
+ol.line>li::before{content:"";position:absolute;left:70px;top:12px;bottom:-10px;border-left:2px solid var(--rule)}
+ol.line>li:last-child::before{display:none}
+ol.line>li::after{content:"";position:absolute;left:64px;top:8px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:3px solid var(--main)}
+ol.line>li.eat::after{background:var(--main)}
+time{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:700;text-align:right}
+li p{margin-top:3px}
+.ride{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:8px;font-size:.92rem;color:var(--sub)}
+.badge{color:#fff;font-weight:700;font-size:.8rem;padding:2px 8px;border-radius:5px;white-space:nowrap}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}
+.split div{background:var(--soft);border-radius:8px;padding:11px 12px;font-size:.94rem}
+.split b{display:block}
+.note{background:var(--warn-bg);border-radius:10px;padding:12px 14px;margin-top:10px;font-size:.95rem}
+.note b{color:var(--warn)}
+.pl{font-weight:600}
+.filter{display:grid;grid-template-columns:40px 1fr;gap:8px;align-items:start;margin-top:14px}
+.filter>b{padding-top:8px;font-size:.92rem}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{font:inherit;font-size:.92rem;padding:7px 12px;border:1px solid var(--rule);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--main);border-color:var(--main);color:var(--main-ink);font-weight:600}
+.chips button:focus-visible{outline:3px solid var(--main);outline-offset:2px}
+.area{font-size:1.15rem}.area small{font-weight:400;color:var(--sub);font-size:.88rem;margin-left:4px}
+h4{margin:16px 0 2px;font-size:.9rem;color:var(--sub)}
+.spots{list-style:none;margin:0;padding:0}
+.spots li{padding:8px 0}
+.spots li+li{border-top:1px solid var(--rule)}
+.spots .pl{display:block}
+.spots span{font-size:.94rem;color:var(--sub)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+td,th{padding:9px 8px 9px 0;text-align:left;border-bottom:1px solid var(--rule);vertical-align:top}
+td:last-child,th:last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;padding-right:0}
+tr:last-child td{border-bottom:0;font-weight:700}
+ul.plain{margin:0;padding-left:20px} ul.plain li+li{margin-top:7px}
+footer{padding:24px 0 56px;color:var(--sub);font-size:.88rem}
+@media (max-width:480px){
+  .split{grid-template-columns:1fr}
+  time{font-size:.94rem;line-height:1.7}
+  nav .wrap{gap:0;padding-left:8px;padding-right:8px;scrollbar-width:none}
+  nav a{padding:10px 5px;font-size:14.5px}
+  ol.line>li{grid-template-columns:50px 1fr;gap:0 24px}
+  ol.line>li::before{left:61px} ol.line>li::after{left:55px}
+}
+@media print{nav{display:none}.card,ol.line>li{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <h1>도쿄 4박 5일</h1>
+  <p class="sub">2027년 1월 13일(수) – 17일(일) · 엄마 2명, 고등학생 3명</p>
+  <p class="sub">밑줄 친 장소 이름을 누르면 구글 지도가 열려요.</p>
+</header>
+<nav aria-label="바로가기"><div class="wrap">
+  <a href="#prep">준비</a><a href="#d1">13 수</a><a href="#d2">14 목</a><a href="#d3">15 금</a><a href="#d4">16 토</a><a href="#d5">17 일</a><a href="#info">정보</a><a href="#more">후보</a>
+</div></nav>
+
+<main class="wrap">
+<section id="prep">
+  <h2>예약 내역</h2>
+  <div class="card"><dl>
+    <dt>가는 편</dt><dd>진에어 LJ235 · 1/13(수)<small>인천 08:05 → 나리타 10:45</small></dd>
+    <dt>공항버스</dt><dd>13:40 출발 · 11번 승강장<small>좌석 2A, 2B, 3A, 3B, 4A</small></dd>
+    <dt>숙소</dt><dd><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%AE%BF%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3%E3%83%9B%E3%83%86%E3%83%AB%20%E6%9C%AC%E9%A4%A8">신주쿠 워싱턴 호텔</a> · 4박<small>트리플룸: 엄마 1 + 아들 2 / 더블룸: 엄마 1 + 아들 1</small></dd>
+    <dt>오는 편</dt><dd>진에어 LJ212 · 1/17(일)<small>나리타 11:10 → 인천 13:50</small></dd>
+  </dl></div>
+
+  <h2 style="margin-top:32px">출발 전에 할 일</h2>
+  <p class="sub">체크 표시는 각자 자기 휴대폰에만 저장돼요.</p>
+  <div class="card"><ul class="todo" id="todo"></ul></div>
+</section>
+<div id="days"></div>
+
+<section id="info">
+  <h2>면세 쇼핑, 방식이 바뀌었어요</h2>
+  <div class="card"><ul class="plain">
+    <li>2026년 11월부터는 매장에서 <b>세금 포함 가격으로 결제</b>하고, 출국할 때 공항에서 확인받은 뒤 환급받아요.</li>
+    <li>한 매장에서 하루 5,000엔 이상(세금 제외) 사야 해요. 결제할 때 <b>여권 원본</b>이 필요해요.</li>
+    <li>환급 방법과 수수료는 매장마다 달라요. 살 때 어떻게 돌려받는지 물어보세요.</li>
+    <li>나리타에서 <b>짐을 부치기 전에</b> 세관 확인 키오스크를 먼저 들러야 해요. 산 물건은 그때까지 꺼낼 수 있게 두세요.</li>
+  </ul></div>
+
+  <h2 style="margin-top:32px">1인 예상 비용</h2>
+  <p class="sub">쇼핑, 항공, 숙박은 뺀 금액이에요. 식비와 교통비는 대략 잡은 값입니다.</p>
+  <div class="card scroll"><table>
+    <tr><th>항목</th><th>엔</th></tr>
+    <tr><td>공항버스 왕복 (편도 3,600)</td><td>7,200</td></tr>
+    <tr><td>시부야 스카이 (15시 이후, 온라인)</td><td>3,400</td></tr>
+    <tr><td>팀랩 보더리스 (날짜별 변동)</td><td>약 3,800</td></tr>
+    <tr><td>신주쿠 교엔</td><td>500</td></tr>
+    <tr><td>시내 지하철, 전철</td><td>약 3,000</td></tr>
+    <tr><td>식사, 간식 (5일)</td><td>약 24,000</td></tr>
+    <tr><td>합계</td><td>약 42,000</td></tr>
+  </table></div>
+
+  <h2 style="margin-top:32px">비가 오거나 지치면</h2>
+  <div class="card"><ul class="plain">
+    <li><b>시부야 스카이</b>는 비나 강풍이면 옥상이 닫혀요. 실내 전망층만 볼 수 있으니 파르코 쇼핑 시간을 늘리세요.</li>
+    <li><b>신주쿠 교엔</b> 대신 늦잠을 자고 바로 시모키타자와로 가도 돼요.</li>
+    <li><b>시모키타자와</b>에 비가 오면 신주쿠의 이세탄, 루미네처럼 실내 쇼핑으로 바꾸세요.</li>
+  </ul></div>
+
+  <h2 style="margin-top:32px">알아두면 편해요</h2>
+  <div class="card"><ul class="plain">
+    <li>교통카드는 아이폰 지갑 앱에서 Suica를 추가하면 가장 간단해요. 실물 카드는 공항이나 역에서 살 수 있어요.</li>
+    <li>따로 다닐 때는 만날 장소와 시간을 먼저 정하세요. 데이터가 안 되는 사람이 없는지도 확인하고요.</li>
+    <li>1월 도쿄는 낮에도 쌀쌀하고 해가 오후 5시쯤 져요. 전망대에 가는 날은 특히 따뜻하게 입으세요.</li>
+    <li>긴급 전화: 경찰 110, 구급·화재 119</li>
+  </ul></div>
+</section>
+
+<section id="more">
+  <h2>예비 후보</h2>
+  <p class="sub">일정에 없는 곳만 모았어요. 줄이 길거나 비가 오거나 시간이 남을 때 골라 보세요. 영업시간이 없는 곳은 따로 확인하지 못했으니 지도에서 보고 가세요.</p>
+  <div class="filter"><b id="l-area">지역</b><div id="f-area" class="chips" role="group" aria-labelledby="l-area"></div></div>
+  <div class="filter"><b id="l-kind">종류</b><div id="f-kind" class="chips" role="group" aria-labelledby="l-kind"></div></div>
+  <p class="sub" id="count" aria-live="polite" style="margin-top:12px"></p>
+  <div id="spots"></div>
+</section>
+</main>
+
+<footer class="wrap">
+  <p>2026년 12월 26일에 확인한 정보예요. 식당 영업시간은 바뀔 수 있으니 가기 전에 지도에서 한 번 더 확인하세요. 이동 시간은 대략적인 값입니다.</p>
+  <p style="margin-top:8px">출처:
+    <a href="https://www.shibuya-scramble-square.com/sky/ticket/">시부야 스카이</a>,
+    <a href="https://www.teamlab.art/e/tokyo/">팀랩 보더리스</a>,
+    <a href="https://www.zaimu.metro.tokyo.lg.jp/tochousha/goannai/tenbou">도쿄도청 전망실</a>,
+    <a href="https://tokyoprojectionmappingproject.jp/en/">도청 프로젝션 매핑</a>,
+    <a href="https://fng.or.jp/shinjuku/en/">신주쿠 교엔</a>,
+    <a href="https://www.meijijingu.or.jp/en/visit/">메이지 신궁</a>,
+    <a href="https://www.tokyotower.co.jp/fee/">도쿄 타워</a>,
+    <a href="https://www.bushikaku.net/search/tokyo_chiba/shinjuku_naritaairport/platform-5825_/">공항버스 시간표</a>,
+    <a href="https://livejapan.com/public/operation/taxfree/en.html">면세 제도</a>,
+    <a href="https://www.yakiniku-king.jp/shop/2380/">야키니쿠 킹</a></p>
+</footer>
+
+<script>
+const TODO=[
+ ["bus","지금","귀국 공항버스 예약","1/17(일) 06:10 호텔 출발 → 08:10 나리타 1터미널. 5명 자리.","https://www.limousinebus.co.jp/en/"],
+ ["bed","지금","더블룸 침대 확인","더블룸은 보통 큰 침대 1개예요. 엄마와 아들이 쓰니 트윈으로 바꿀 수 있는지 호텔에 문의하세요."],
+ ["lab","지금","팀랩 보더리스 예매","1/14(목) 16:30 입장. 전날인 1/13은 휴관이에요.","https://www.teamlab.art/e/tokyo/"],
+ ["meat","1월 초까지","저녁 식당 2곳 예약","1/13 18:30 규카츠 모토무라 신주쿠 남쪽출구점, 1/16 18:30 야키니쿠 킹. 둘 다 5명.","https://www.tablecheck.com/ko/gyukatsu-motomura-shinjuku-minamiguchi"],
+ ["sky","1월 1일","시부야 스카이 예매","1/15(금) 16:00 입장. 2주 전부터 판매하고 노을 시간대는 빨리 매진돼요.","https://www.shibuya-scramble-square.com/sky/ticket/"],
+ ["vjw","출발 전주","Visit Japan Web 등록","입국심사와 세관 QR을 각자 만들어 캡처해 두세요.","https://www.vjw.digital.go.jp/"],
+ ["pack","전날","짐 챙기기","여권, 110V용 돼지코 어댑터, 보조배터리(기내 휴대), 데이터 eSIM, 쇼핑용 빈 가방"]
+];
+const L={JY:["JR 야마노테선","#4d7a12"],JC:["JR 주오선","#c2410c"],G:["긴자선","#b45309"],H:["히비야선","#5f6b73"],E:["오에도선","#b0126b"],OH:["오다큐선","#1d62b5"],BUS:["공항버스","#0b5563"],W:["도보","#475569"]};
+// 글 안에서 [[보이는 이름|구글 지도 검색어]] 로 쓰면 지도 링크가 됩니다.
+// [시간, 제목, 설명, {eat, ride:[노선,설명], split:[엄마,아들], note}]
+const DAYS=[
+{id:"d1",t:"1월 13일 수요일",s:"도착, 도청 야경, 신주쿠",x:[
+ ["05:45","[[인천공항 2터미널|인천국제공항 제2여객터미널]] 도착","탑승권의 터미널을 한 번 더 확인하세요."],
+ ["08:05","인천 출발","LJ235"],
+ ["10:45","[[나리타공항 1터미널|成田空港 第1ターミナル]] 도착, 입국심사","짐 찾고 세관까지 1시간 이상 잡았어요."],
+ ["12:00","공항에서 점심","1터미널 중앙 건물에서 줄이 짧은 곳으로 고르세요. 5층 [[회전초밥 미사키|回転寿司みさき 成田空港第1ターミナル]], [[이치카쿠야 라멘|横浜家系ラーメン 壱角家 成田空港第1ターミナル]], 4층 [[맥도날드|マクドナルド 成田空港第1ターミナル4F店]]. 입국이 늦어지면 편의점에서 사서 버스 타기 전에 먹어요.",{eat:1,note:"<b>13:25까지</b> [[11번 승강장|成田空港 第1ターミナル 11番バスのりば]]에 모이기. 버스는 기다려주지 않아요."}],
+ ["13:40","공항버스 출발","호텔 앞까지 갈아타지 않고 가요. 15:20~15:55쯤 도착 예정.",{ride:["BUS","11번 승강장 · 약 2시간"]}],
+ ["16:00","[[신주쿠 워싱턴 호텔|新宿ワシントンホテル 本館]] 체크인","체크인은 14시부터예요. 잠깐 쉬었다 나가요."],
+ ["16:40","[[도쿄도청 전망실|東京都庁 南展望室]]","45층에서 무료로 보는 노을과 야경. 남쪽 전망실은 21:30까지 입장할 수 있으니 버스가 늦어도 괜찮아요.",{ride:["W","호텔에서 약 10분"]}],
+ ["17:30","[[도청 프로젝션 매핑|東京都庁 都民広場]]","건물 벽 전체에 비추는 무료 영상 쇼. 17:30부터 30분 간격이에요."],
+ ["18:30","저녁: [[규카츠 모토무라 신주쿠 남쪽출구점|牛かつもと村 新宿南口店]]","겉만 튀긴 소고기를 돌판에 직접 구워 먹어요. 11:00~22:00, 1인 2,000~3,000엔.",{eat:1}],
+ ["20:00","신주쿠 밤 구경","[[3D 고양이 전광판|新宿東口の猫 クロス新宿ビジョン]], [[가부키초 고질라|ゴジラヘッド 新宿]], [[돈키호테 가부키초점|ドン・キホーテ 新宿歌舞伎町店]]. 골목 안쪽 호객은 따라가지 마세요."],
+ ["21:30","[[호텔|新宿ワシントンホテル 本館]] 도착",""]
+]},
+{id:"d2",t:"1월 14일 목요일",s:"아사쿠사, 긴자, 팀랩, 도쿄 타워",x:[
+ ["08:45","호텔 출발","",{ride:["JC","[[신주쿠역|新宿駅]] → [[간다역|神田駅 東京]], 긴자선으로 갈아타고 [[아사쿠사역|浅草駅 銀座線]] · 약 45분"]}],
+ ["09:40","[[센소지|浅草寺]]와 [[나카미세 거리|仲見世通り 浅草]]","[[가미나리몬|雷門]]에서 단체 사진을 찍고 상점가를 구경해요. 메론빵과 말차 아이스크림이 유명해요."],
+ ["11:00","점심: [[다이코쿠야 텐푸라|大黒家天麩羅 本店 浅草]]","참기름 향이 진한 오래된 튀김덮밥집. 문 여는 11시에 맞춰 가요. 텐동 2,000엔부터.",{eat:1}],
+ ["12:30","긴자로 이동","",{ride:["G","[[아사쿠사역|浅草駅 銀座線]] → [[긴자역|銀座駅]] · 약 17분"]}],
+ ["13:00","긴자 쇼핑","15:50에 [[긴자역|銀座駅]]에서 다시 만나요.",{split:["[[긴자 식스|GINZA SIX]], [[미쓰코시 백화점|銀座三越]], [[문구점 이토야|銀座 伊東屋 本店]]","[[유니클로 긴자점|ユニクロ 銀座店]](12층 규모), 가까운 [[GU 긴자점|GU 銀座店]]"]}],
+ ["16:00","가미야초로 이동","",{ride:["H","[[긴자역|銀座駅]] → [[가미야초역|神谷町駅]] · 약 10분"]}],
+ ["16:30","[[팀랩 보더리스|チームラボボーダレス 麻布台ヒルズ]]","빛과 영상으로 채운 디지털 미술관. 두 시간 이상 잡으세요. 거울 바닥이 있어 치마보다 바지가 편해요."],
+ ["19:00","저녁: [[멘손 레이지|麺尊RAGE 麻布台ヒルズ]]","[[아자부다이 힐스|麻布台ヒルズ]] 지하 1층 라멘집. 11:00~22:00, 주문은 21:30까지. 자리가 없으면 단지 안 다른 식당으로 가요.",{eat:1}],
+ ["20:15","[[도쿄 타워|東京タワー]] 야경","아래에서 사진만 찍어도 충분해요. 올라가면 메인 데크 성인 1,500엔, 고등학생 1,200엔.",{ride:["W","약 10분"]}],
+ ["21:15","호텔로","",{ride:["E","[[아카바네바시역|赤羽橋駅]] → [[도초마에역|都庁前駅]], 갈아타지 않음 · 약 20분"]}]
+]},
+{id:"d3",t:"1월 15일 금요일",s:"하라주쿠, 오모테산도, 시부야",x:[
+ ["09:00","호텔 출발","",{ride:["JY","[[신주쿠역|新宿駅]] → [[하라주쿠역|原宿駅]] · 약 5분"]}],
+ ["09:30","[[메이지 신궁|明治神宮]]","큰 나무 사이로 걷는 조용한 숲길. 1월은 06:40~16:20."],
+ ["10:45","[[다케시타 거리|竹下通り]]","크레페, 소품, 저렴한 옷가게. 사람이 몰리기 전에 먼저 봐요."],
+ ["11:40","점심: [[마이센 아오야마 본점|とんかつ まい泉 青山本店]]","부드러운 돈카츠로 유명한 집. 11:00~22:00, 1인 2,000~3,000엔.",{eat:1}],
+ ["13:00","[[오모테산도|表参道 ケヤキ並木]]와 [[캣스트리트|キャットストリート 渋谷]]","15:20에 [[캣스트리트의 시부야 쪽 끝|キャットストリート 渋谷 宮下公園前]]에서 다시 만나요.",{split:["[[오모테산도 힐스|表参道ヒルズ]], [[앳코스메 도쿄|@cosme TOKYO 原宿]](화장품)","캣스트리트의 [[휴먼 메이드|HUMAN MADE 原宿]], [[베이프|BAPE STORE 原宿]] 같은 스트리트 브랜드와 스니커즈"]}],
+ ["16:00","[[시부야 스카이|SHIBUYA SKY]]","229m 옥상 전망대. 해가 16:50쯤 져서 낮, 노을, 야경을 한 번에 봐요. 가방과 모자는 옥상에 못 가져가니 사물함에 넣어요.",{note:"<b>1월 1일 예매 필수.</b> 매진이면 [[도쿄 타워|東京タワー]] 전망대나 오전 시간대로 바꾸세요."}],
+ ["17:45","[[스크램블 교차로|渋谷スクランブル交差点]], [[시부야 파르코|渋谷PARCO]]","파르코 6층에 [[닌텐도|Nintendo TOKYO 渋谷PARCO]], [[포켓몬|ポケモンセンターシブヤ]], [[점프|JUMP SHOP 渋谷店]] 매장이 모여 있어요."],
+ ["19:15","저녁: [[우오베이 회전초밥|魚べい 渋谷道玄坂店]]","주문하면 레일로 바로 배달돼요. 양껏 먹어도 부담이 적어요. 예약은 안 되니 줄을 서요.",{eat:1}],
+ ["20:30","[[메가 돈키호테 시부야|MEGAドン・キホーテ 渋谷本店]]","과자와 약, 화장품 선물은 여기서 한 번에."],
+ ["21:30","호텔로","",{ride:["JY","[[시부야역|渋谷駅]] → [[신주쿠역|新宿駅]] · 약 7분"]}]
+]},
+{id:"d4",t:"1월 16일 토요일",s:"신주쿠 교엔, 시모키타자와, 마지막 쇼핑",x:[
+ ["09:00","[[신주쿠 교엔|新宿御苑 新宿門]]","넓은 정원과 연못 앞 [[스타벅스|スターバックス 新宿御苑店]]. 성인 500엔."],
+ ["10:30","시모키타자와로 이동","",{ride:["OH","[[신주쿠역|新宿駅 小田急線]] → [[시모키타자와역|下北沢駅]] · 약 10분"]}],
+ ["11:00","점심: [[사무라이 스프카레|Rojiura Curry SAMURAI. 下北沢店]]","채소가 듬뿍 들어간 삿포로식 카레. 예약이 안 되니 문 여는 11시에 맞춰 가요.",{eat:1}],
+ ["12:15","빈티지 옷 쇼핑","14:15에 [[시모키타자와역|下北沢駅]]에서 다시 만나요. 2,000~3,000엔대 옷이 많아 고등학생 용돈으로도 고를 만해요.",{split:["소품과 카페가 모인 [[리로드|reload 下北沢]], [[미칸 시모키타|ミカン下北]]","[[뉴욕 조 익스체인지|NEW YORK JOE EXCHANGE 下北沢店]], [[플라밍고|古着屋 Flamingo 下北沢]], [[시카고|原宿シカゴ 下北沢店]]"]}],
+ ["14:30","[[시로히게 슈크림 공방|白髭のシュークリーム工房 世田谷代田]]","토토로 모양 슈크림. 10:30~19:00, 인기 맛은 일찍 떨어져요.",{eat:1,ride:["W","시모키타자와에서 약 15분"]}],
+ ["15:45","신주쿠에서 마지막 쇼핑","18:15에 [[신주쿠역 서쪽 출구|新宿駅 西口]]에서 다시 만나요.",{ride:["OH","[[세타가야다이타역|世田谷代田駅]] → [[신주쿠역|新宿駅 小田急線]] · 약 15분"],split:["[[이세탄 백화점|伊勢丹 新宿店]]과 지하 식품관, [[루미네|ルミネ新宿]]","[[알펜 도쿄|Alpen TOKYO 新宿本店]](스포츠), [[ABC마트|ABC-MART GRAND STAGE 新宿]], [[빅카메라|ビックカメラ 新宿西口店]]"]}],
+ ["18:30","저녁: [[야키니쿠 킹|焼肉きんぐ 新宿西口大ガード店]]","태블릿으로 주문하는 고기 무한리필. 코스는 3,498~5,368엔. 토요일이라 예약하고 가요.",{eat:1}],
+ ["20:45","[[호텔|新宿ワシントンホテル 本館]]에서 짐 싸기","면세로 산 물건은 한 가방에 모으고, 내일 아침거리를 편의점에서 사 두세요.",{note:"<b>내일 05:15 기상.</b> 버스가 06:10에 떠나요."}]
+]},
+{id:"d5",t:"1월 17일 일요일",s:"집으로",x:[
+ ["05:50","체크아웃, [[호텔 버스 정류장|新宿ワシントンホテル リムジンバス 乗り場]]","여권과 냉장고, 콘센트를 확인하세요."],
+ ["06:10","공항버스 출발","[[나리타 1터미널|成田空港 第1ターミナル]] 08:10 도착 예정.",{ride:["BUS","3,600엔 · 약 2시간"],note:"<b>놓쳤다면:</b> 06:40 버스(08:55 도착)나 [[신주쿠역|新宿駅]] 06:34 나리타 익스프레스(07:58 도착). 07:40 버스는 10:05에 도착해 너무 늦어요."}],
+ ["08:10","면세 환급 확인 먼저","짐을 부치기 전에 세관 확인 키오스크를 들러요."],
+ ["08:45","체크인하고 짐 부치기","카운터 번호는 공항 전광판에서 확인하세요."],
+ ["09:45","보안검색, 출국심사","남은 시간에 면세점에서 과자 선물을 사요."],
+ ["11:10","나리타 출발","LJ212"],
+ ["13:50","[[인천공항|인천국제공항 제2여객터미널]] 도착","수고하셨어요!"]
+]}];
+// 예비 후보: 지역 → [종류, 이름, 지도 검색어, 설명]
+const SPARE=[
+["신주쿠","13일, 16일",[
+ ["이색 먹거리","자우오 (낚시 식당)","釣船茶屋ざうお 新宿店","직접 낚은 생선을 요리해 줘요. 우리 호텔 1층이라 가기 편해요. 예약 추천."],
+ ["이색 먹거리","10엔빵 (신오쿠보)","大王チーズ10円パン 新大久保","10엔 동전 모양 치즈빵. 10:00~23:00."],
+ ["식당","후운지 츠케멘","風雲児 新宿","진한 국물에 찍어 먹는 면. 11:00~15:00, 17:00~21:00, 국물이 떨어지면 끝."],
+ ["식당","우동 신","うどん慎 新宿","버터 명란 우동이 인기. 대기가 1시간을 넘기도 해요."],
+ ["식당","츠나하치 별관 (튀김)","天ぷら新宿つな八 別館","11:00~22:00. 본점은 재건축으로 휴업 중이라 별관으로 가야 해요."],
+ ["식당","도쿠류 야키니쿠","焼肉 徳龍 新宿西口店","와규 무한리필. 야키니쿠 킹 예약이 안 될 때 대신 가요."],
+ ["카페·간식","다카노 후르츠 팔러","タカノフルーツパーラー 新宿本店","제철 과일 파르페. 엄마들 휴식용."],
+ ["관광","하나조노 신사","花園神社 新宿","번화가 한가운데의 붉은 신사."],
+ ["관광","오모이데 요코초","思い出横丁 新宿","등불이 이어진 옛 골목. 술집이 많아 사진만 찍고 지나가요."],
+ ["쇼핑","다카시마야 타임스 스퀘어","新宿高島屋 タイムズスクエア","백화점과 잡화점 핸즈를 한 번에."],
+ ["쇼핑","게이오 백화점","京王百貨店 新宿店","서쪽 출구 바로 앞. 2027년 3월까지 일부 층 공사 중."],
+ ["기타","도큐 가부키초 타워","東急歌舞伎町タワー","대형 게임센터와 푸드홀. 아들들 비 오는 날용."]
+]],
+["아사쿠사·우에노","14일 오전",[
+ ["이색 먹거리","커비 카페","カービィカフェ TOKYO 東京ソラマチ","커비 모양 음식이 나오는 캐릭터 카페. 예약 방법을 미리 확인하세요."],
+ ["이색 먹거리","소메타로 오코노미야키","風流お好み焼き 染太郎 浅草","오래된 목조 집에서 철판에 직접 부쳐 먹어요."],
+ ["식당","아사쿠사 이마한 (스키야키)","浅草今半 国際通り本店","11:30~21:30. 점심 약 5,000엔으로 특별한 한 끼."],
+ ["카페·간식","가게츠도 메론빵","浅草花月堂 本店","갓 구운 큰 메론빵 320엔. 다 팔리면 끝."],
+ ["카페·간식","스즈키엔 말차 아이스크림","壽々喜園 浅草本店","진하기를 골라 먹어요. 11:00~17:00."],
+ ["카페·간식","아사쿠사 멘치","浅草メンチ","길에서 먹는 고기튀김. 10:00~19:00."],
+ ["관광","도쿄 스카이트리","東京スカイツリー","시부야 스카이가 매진일 때 대신할 전망대."],
+ ["관광","아사쿠사 문화관광센터","浅草文化観光センター 展望テラス","가미나리몬 맞은편 무료 전망 테라스."],
+ ["쇼핑","갓파바시 도구 거리","かっぱ橋道具街","그릇, 칼, 음식 모형. 일요일엔 쉬는 가게가 많아요."],
+ ["쇼핑","아메요코 시장","アメ横商店街 上野","간식, 신발, 스포츠 의류를 파는 시장 골목."],
+ ["쇼핑","소라마치","東京ソラマチ","스카이트리 아래 대형 쇼핑몰. 캐릭터 매장이 많아요."],
+ ["기타","기모노 대여","浅草 着物レンタル","입고 센소지에서 사진 찍기. 아침 시간 예약이 좋아요."]
+]],
+["긴자·쓰키지","14일 오후",[
+ ["이색 먹거리","쓰키지 야마초 계란말이","築地山長","꼬치에 꽂아 주는 따끈한 계란말이. 아침에 가야 해요."],
+ ["이색 먹거리","쓰키시마 몬자 거리","月島もんじゃストリート","철판에 눌러 먹는 도쿄 명물 몬자야키 골목."],
+ ["식당","카가리 (닭 국물 라멘)","銀座 篝 本店","크림처럼 진한 닭 국물 라멘. 줄이 길어요."],
+ ["식당","렌가테이 (경양식)","煉瓦亭 銀座","돈카츠 원조로 알려진 노포. 11:15~14:00, 17:30~20:00, 일요일 휴무."],
+ ["카페·간식","긴자 웨스트","銀座ウエスト 本店","고전적인 분위기의 케이크 카페."],
+ ["카페·간식","기무라야 팥빵","銀座木村屋總本店","오래된 단팥빵 가게. 선물용으로도 좋아요."],
+ ["관광","쓰키지 장외시장","築地場外市場","아침에 여는 해산물 간식 거리. 오후엔 거의 닫아요."],
+ ["관광","가부키자","歌舞伎座 銀座","전통 극장 건물 앞에서 사진."],
+ ["쇼핑","유니클로 도쿄","UNIQLO TOKYO 銀座","긴자점과 다른 또 하나의 대형 매장."],
+ ["쇼핑","무인양품 긴자","無印良品 銀座","옷, 생활용품, 식당까지 있는 대표 매장."],
+ ["쇼핑","도쿄역 캐릭터 스트리트","東京キャラクターストリート","캐릭터 매장이 모인 지하상가."],
+ ["기타","하쿠힌칸 토이파크","博品館 TOY PARK 銀座","층마다 장난감이 가득한 완구점."]
+]],
+["아자부다이·롯폰기","14일 저녁",[
+ ["식당","아자부다이 힐스 마켓","麻布台ヒルズマーケット","팀랩 근처 지하 식품관. 여러 가게에서 골라 먹기 좋아요."],
+ ["식당","이치란 롯폰기점","一蘭 六本木店","실패 없는 돈코츠 라멘. 한 명씩 앉는 자리예요."],
+ ["카페·간식","아라비카 커피","% ARABICA 麻布台ヒルズ","팀랩 입장 전 잠깐 쉬기."],
+ ["관광","조조지","増上寺","절 뒤로 도쿄 타워가 보이는 사진 명소."],
+ ["관광","도쿄 시티뷰","東京シティビュー 六本木ヒルズ","도쿄 타워가 정면으로 보이는 전망대."],
+ ["쇼핑","롯폰기 힐스","六本木ヒルズ","브랜드 매장과 거미 조각상."]
+]],
+["하라주쿠·오모테산도","15일 낮",[
+ ["이색 먹거리","토티 캔디 팩토리","TOTTI CANDY FACTORY 原宿","얼굴보다 큰 무지개 솜사탕."],
+ ["식당","하라주쿠 교자로","原宿餃子樓","저렴한 군만두집. 11:30~22:00."],
+ ["식당","아후리 하라주쿠","AFURI 原宿","유자 향 나는 깔끔한 라멘."],
+ ["카페·간식","마리온 크레페","マリオンクレープ 原宿竹下通り店","다케시타 거리의 대표 간식."],
+ ["관광","네즈 미술관","根津美術館","조용한 일본 정원이 있는 미술관. 엄마들용."],
+ ["관광","도고 신사","東郷神社 原宿","다케시타 거리 바로 옆 연못 있는 신사."],
+ ["쇼핑","하라카도","東急プラザ原宿 ハラカド","11:00~21:00. 옥상 테라스 전망이 좋아요."],
+ ["쇼핑","라포레 하라주쿠","ラフォーレ原宿","개성 강한 젊은 브랜드가 모인 패션몰."],
+ ["쇼핑","키디랜드","キデイランド 原宿店","스누피, 리락쿠마 등 캐릭터 전문점."],
+ ["기타","고스기유 하라주쿠","小杉湯原宿","하라카도 지하의 동네 목욕탕. 7:00~23:00."]
+]],
+["시부야","15일 저녁",[
+ ["식당","키와미야 햄버그","極味や 渋谷パルコ店","돌판에 직접 익혀 먹어요. 평일 11:30~23:00, 예약 불가."],
+ ["식당","히키니쿠토 코메","挽肉と米 渋谷店","숯불 햄버그와 갓 지은 밥. 예약 방법을 미리 확인하세요."],
+ ["관광","하치코 동상","忠犬ハチ公像","만남의 장소로 쓰기 좋아요."],
+ ["관광","요요기 공원","代々木公園","메이지 신궁 옆 넓은 공원."],
+ ["쇼핑","미야시타 파크","MIYASHITA PARK","옥상 공원이 있는 쇼핑몰. 스트리트 브랜드가 많아요. 11:00~21:00."],
+ ["쇼핑","시부야 109","SHIBUYA109 渋谷店","10대 패션 중심. 10:00~21:00."],
+ ["쇼핑","타워레코드 시부야","タワーレコード 渋谷店","건물 전체가 음반 매장. K팝 층도 있어요."],
+ ["기타","스티커 사진 모레루 미뇽","moreru mignon SHIBUYA109","시부야 109 지하 2층의 스티커 사진 매장. 10:00부터."]
+]],
+["시모키타자와","16일 낮",[
+ ["이색 먹거리","덴마야 카레빵","カレーパン専門店 天馬 下北沢","속이 꽉 찬 카레빵 전문점."],
+ ["식당","매직 스파이스","マジックスパイス 下北沢店","맵기를 고르는 스프카레. 사무라이 줄이 길 때 대신 가요."],
+ ["카페·간식","베어 폰드 에스프레소","BEAR POND ESPRESSO 下北沢","진한 에스프레소로 알려진 작은 카페."],
+ ["관광","고토쿠지","豪徳寺","복고양이 인형이 가득한 절. 전철로 몇 정거장."],
+ ["쇼핑","도요백화점 별관","東洋百貨店 別館 下北沢","작은 빈티지 가게 모음. 11:00~20:00. 본관은 폐점했어요."],
+ ["쇼핑","빌리지 뱅가드","ヴィレッジヴァンガード 下北沢店","책과 엉뚱한 잡화가 뒤섞인 가게."],
+ ["기타","보너스 트랙","BONUS TRACK 下北沢","슈크림 가게 가는 길에 있는 작은 상점 골목."]
+]],
+["나리타공항","13일, 17일",[
+ ["식당","한미선 (한식)","韓美膳 成田空港第1ターミナル","4층. 8:30~20:30."],
+ ["식당","스시 교타쓰","すし京辰 成田空港第1ターミナル北ウイング店","보안검색 후 3층. 9:00~17:00, 귀국 날 마지막 초밥."]
+]],
+["다른 동네","일정을 바꿀 때",[
+ ["관광","가마쿠라","鎌倉駅","바다와 대불을 보는 당일치기. 왕복 이동이 길어 하루를 통째로 써야 해요."],
+ ["관광","기치조지·이노카시라 공원","井の頭恩賜公園","공원 산책과 아기자기한 상점가."],
+ ["쇼핑","아키하바라","秋葉原電気街","애니, 게임, 피규어, 전자제품."],
+ ["쇼핑","나카노 브로드웨이","中野ブロードウェイ","중고 피규어와 만화. 만다라케는 12:00~20:00."],
+ ["쇼핑","이케부쿠로 선샤인 시티","サンシャインシティ 池袋","포켓몬센터가 있는 실내 쇼핑몰. 비 오는 날 좋아요."],
+ ["쇼핑","다이칸야마 츠타야","代官山 蔦屋書店","엄마들이 좋아할 서점과 카페 거리."]
+]]
+];
+const gm=(name,q)=>`<a class="pl" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}">${name}</a>`;
+const T=s=>s.replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g,(_,n,q)=>gm(n,q));
+document.getElementById("days").innerHTML=DAYS.map(d=>`<section id="${d.id}"><h2>${d.t}</h2><p class="sub">${d.s}</p><ol class="line">${d.x.map(([t,h,p,o={}])=>`<li${o.eat?' class="eat"':''}><time>${t}</time><div><h3>${T(h)}</h3>${p?`<p>${T(p)}</p>`:""}${o.ride?`<div class="ride"><span class="badge" style="background:${L[o.ride[0]][1]}">${L[o.ride[0]][0]}</span><span>${T(o.ride[1])}</span></div>`:""}${o.split?`<div class="split"><div><b>엄마들</b>${T(o.split[0])}</div><div><b>아들들</b>${T(o.split[1])}</div></div>`:""}${o.note?`<div class="note">${T(o.note)}</div>`:""}</div></li>`).join("")}</ol></section>`).join("");
+// 예비 후보 필터
+const KINDS=["식당","이색 먹거리","카페·간식","관광","쇼핑","기타"],pick={area:"전체",kind:"전체"};
+const chips=(id,key,list)=>{const el=document.getElementById(id);
+ el.innerHTML=["전체",...list].map(v=>`<button type="button" aria-pressed="${v==="전체"}">${v}</button>`).join("");
+ el.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;pick[key]=b.textContent;
+  el.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));spare()})};
+function spare(){let n=0;
+ const html=SPARE.filter(a=>pick.area==="전체"||a[0]===pick.area).map(([area,when,list])=>{
+  const r=list.filter(i=>pick.kind==="전체"||i[0]===pick.kind);n+=r.length;
+  return r.length?`<div class="card"><h3 class="area">${area} <small>${when}</small></h3>${KINDS.map(k=>{const g=r.filter(i=>i[0]===k);
+   return g.length?`<h4>${k}</h4><ul class="spots">${g.map(i=>`<li>${gm(i[1],i[2])}<span>${i[3]}</span></li>`).join("")}</ul>`:""}).join("")}</div>`:""}).join("");
+ document.getElementById("spots").innerHTML=html||'<p class="card">이 지역에는 해당 종류의 후보가 없어요. 다른 종류를 골라 보세요.</p>';
+ document.getElementById("count").textContent=`${n}곳`}
+chips("f-area","area",SPARE.map(a=>a[0]));chips("f-kind","kind",KINDS);spare();
+const store={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
+const todo=document.getElementById("todo");
+todo.innerHTML=TODO.map(([id,w,h,p,u])=>`<li><label><input type="checkbox" data-id="${id}"${store.get("tokyo-"+id)==="1"?" checked":""}><span><span class="when">${w}</span> · <b>${h}</b><small>${p}${u?` <a target="_blank" rel="noopener" href="${u}">사이트 열기</a>`:""}</small></span></label></li>`).join("");
+todo.addEventListener("change",e=>store.set("tokyo-"+e.target.dataset.id,e.target.checked?"1":"0"));
+const links=[...document.querySelectorAll("nav a")],secs=links.map(a=>document.querySelector(a.hash));
+function mark(){let i=0;secs.forEach((s,n)=>{if(s.getBoundingClientRect().top<120)i=n});
+ if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)i=secs.length-1;
+ links.forEach((a,n)=>{a.classList.toggle("on",n===i);n===i?a.setAttribute("aria-current","true"):a.removeAttribute("aria-current")})}
+addEventListener("scroll",mark,{passive:true});mark();
+// 여행 중에 열면 오늘 일정으로 이동 (일본 시간 기준)
+const today=new Intl.DateTimeFormat("sv-SE",{timeZone:"Asia/Tokyo"}).format(new Date());
+const k=["2027-01-13","2027-01-14","2027-01-15","2027-01-16","2027-01-17"].indexOf(today);
+if(k>=0&&!location.hash)document.getElementById("d"+(k+1)).scrollIntoView();
+</script>
+</body>
+</html>
